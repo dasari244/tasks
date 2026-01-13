@@ -1,0 +1,99 @@
+.app-header {
+    position: sticky;
+    top: 0;
+    background: var(--bg-primary);
+    z-index: var(--z-dropdown);
+    padding-top: env(safe-area-inset-top, 0px);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-md) var(--space-lg);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.app-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.task-count {
+    background: var(--accent);
+    color: white;
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    min-width: 24px;
+    text-align: center;
+}
+
+.header-actions {
+    display: flex;
+    gap: var(--space-xs);
+}
+
+.header-actions .btn.warning {
+    color: var(--warning);
+}
+
+/* Search bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin: 0 var(--space-lg) var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.search-icon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: var(--space-sm);
+    font-size: var(--font-size-md);
+}
+
+.search-bar input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* Notification banner */
+.notification-banner {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin: 0 var(--space-lg) var(--space-md);
+    padding: var(--space-md);
+    background: var(--warning-bg);
+    border-radius: var(--radius-md);
+    color: var(--warning);
+    font-size: var(--font-size-sm);
+}
+
+.notification-banner span {
+    flex: 1;
+}
+
+.btn-sm {
+    padding: var(--space-sm) var(--space-md);
+    font-size: var(--font-size-sm);
+}

@@ -1,0 +1,84 @@
+.task-list {
+    padding: var(--space-md);
+    padding-bottom: 120px;
+    /* Space for FAB */
+}
+
+.task-list-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2xl);
+    gap: var(--space-md);
+    color: var(--text-muted);
+}
+
+.loading-spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid var(--border-color);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Task sections */
+.task-section {
+    margin-bottom: var(--space-lg);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-xs);
+    margin-bottom: var(--space-sm);
+}
+
+.section-header h3 {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.section-header .count {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    background: var(--bg-tertiary);
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    font-weight: 500;
+}
+
+.section-header.overdue {
+    color: var(--danger);
+}
+
+.section-header.overdue h3 {
+    color: var(--danger);
+}
+
+.section-header.upcoming {
+    color: var(--accent);
+}
+
+.section-header.upcoming h3 {
+    color: var(--accent);
+}
+
+.section-header.completed {
+    color: var(--success);
+}
+
+.section-header.completed h3 {
+    color: var(--success);
+}
+
+.task-section-content {
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,198 @@
+.task-item-wrapper {
+    position: relative;
+    margin-bottom: var(--space-sm);
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+}
+
+/* Swipe action backgrounds */
+.swipe-actions {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.swipe-action {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    font-size: var(--font-size-xs);
+    font-weight: 500;
+    color: white;
+    opacity: 0.8;
+    transition: opacity var(--transition-fast);
+}
+
+.swipe-action.active {
+    opacity: 1;
+}
+
+.swipe-action-complete {
+    background: var(--success);
+    padding-left: var(--space-lg);
+}
+
+.swipe-action-delete {
+    background: var(--danger);
+    padding-right: var(--space-lg);
+}
+
+/* Task card */
+.task-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.1s ease-out, box-shadow var(--transition-fast);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y;
+    overflow: hidden;
+}
+
+.task-item:not(.swiping) {
+    transition: transform 0.3s ease-out;
+}
+
+.task-item:active:not(.swiping) {
+    transform: scale(0.98);
+}
+
+.task-item.completed {
+    opacity: 0.7;
+}
+
+.task-item.completed .task-title {
+    text-decoration: line-through;
+    color: var(--text-muted);
+}
+
+.task-item.overdue {
+    border-left: 3px solid var(--danger);
+}
+
+/* Priority indicator */
+.task-priority {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+}
+
+/* Content */
+.task-content {
+    flex: 1;
+    min-width: 0;
+    padding-left: var(--space-sm);
+}
+
+.task-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-xs);
+}
+
+.task-title {
+    font-size: var(--font-size-md);
+    font-weight: 500;
+    color: var(--text-primary);
+    margin: 0;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.task-completed-badge {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--success);
+    color: white;
+    border-radius: var(--radius-full);
+    flex-shrink: 0;
+}
+
+.task-description {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin: 0 0 var(--space-sm);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Meta info */
+.task-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    align-items: center;
+}
+
+.task-time {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+.task-time.overdue {
+    color: var(--danger);
+}
+
+.time-separator {
+    opacity: 0.5;
+}
+
+.relative-time {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.task-priority-badge {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: var(--font-size-xs);
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* Thumbnail */
+.task-thumbnail {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.task-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Arrow */
+.task-arrow {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
